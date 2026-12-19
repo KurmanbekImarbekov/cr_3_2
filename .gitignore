@@ -1,0 +1,16 @@
+
+venv/
+.venv/
+.env
+
+# python
+__pycache__/
+*.pyc
+
+
+*.db
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/
